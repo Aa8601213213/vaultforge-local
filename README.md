@@ -1,10 +1,14 @@
 # VaultForge Local — Destiny 2 Companion Utility
 
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
+
 ![VaultForge Local Banner](./banner.png)
 
 > **100% offline Destiny 2 Triple-100 Armor Build Solver (DIM CSV), Meta God Roll Reference, and Weekly Reset & Xur countdown utility.**
 
-[![Get on itch.io](https://img.shields.io/badge/Download%20on%20itch.io-%246.99%20One--Time-fa5c5c?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/vaultforge-local)
 ![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078d4?style=for-the-badge)
 ![Zero Memory Read](https://img.shields.io/badge/Architecture-Zero%20Memory%20%7C%20Zero%20Hooks-2ea44f?style=for-the-badge)
 
@@ -14,7 +18,7 @@
 
 Get the standalone portable Windows `.exe` (9.04 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page:
 
-**👉 [https://yjynkiaw.itch.io/vaultforge-local](https://yjynkiaw.itch.io/vaultforge-local)**
+**👉 [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)**
 
 ---
 
@@ -59,5 +63,5 @@ Get the standalone portable Windows `.exe` (9.04 MB, no installer, no subscripti
 
 All official releases, changelogs, and launch devlogs are published exclusively on itch.io:
 
-- **Store Page & Releases**: [https://yjynkiaw.itch.io/vaultforge-local](https://yjynkiaw.itch.io/vaultforge-local)
+- **Store Page & Releases**: [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)
 - **Bug Reports / Feature Requests**: Open an issue in this repository.
